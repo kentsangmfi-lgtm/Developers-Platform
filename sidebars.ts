@@ -11,6 +11,7 @@ const sidebars: SidebarsConfig = {
         'getting-started/first-trade',
         'getting-started/get-prices',
         'realtime-chart-server/overview',
+        'getting-started/credential-safe-logging',
         'fx-server/general-rest-api-information',
       ],
     },
